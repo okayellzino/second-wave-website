@@ -1,0 +1,14 @@
+# Settings that only work on this computer
+.claude/
+
+# Internal notes, kept off the public repo
+CLAUDE.md
+
+# Private settings, in case any are added later
+.env
+.env.*
+
+# Files Windows and Mac create by themselves
+Thumbs.db
+desktop.ini
+.DS_Store
