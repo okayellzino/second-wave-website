@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="2 2 44 44" width="512" height="512" role="img" aria-label="Second Wave Acquisition">
+  <clipPath id="badge"><circle cx="24" cy="24" r="22"/></clipPath>
+  <g clip-path="url(#badge)">
+    <rect width="48" height="48" fill="#1f3a34"/>
+    <path fill="#d9653b" d="M0 25C8 11 17 11 25 24S41 35 48 24V48H0Z"/>
+    <path fill="#f6c8b3" d="M0 37C8 28 16 28 24 36S40 43 48 35V48H0Z"/>
+  </g>
+</svg>

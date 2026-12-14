@@ -130,8 +130,16 @@ p { margin: 0 0 1em; }
   color: var(--ink);
   text-decoration: none;
   margin: 0;
+  white-space: nowrap;
 }
 .logo span { color: var(--accent); }
+.logo img {
+  display: inline-block;
+  width: 34px;
+  height: 34px;
+  margin-right: 0.6rem;
+  vertical-align: middle;
+}
 
 .site-nav { display: flex; align-items: center; gap: 1.8rem; }
 .site-nav a:not(.btn) {
@@ -427,14 +435,9 @@ p { margin: 0 0 1em; }
   .offer-image img { aspect-ratio: 16 / 9; height: auto; }
 }
 
-/* ---------- Phone ---------- */
+/* ---------- Menu button (tablets and phones) ---------- */
 
-@media (max-width: 760px) {
-  body { font-size: 1rem; }
-  .section { padding: 4rem 0; }
-  .hero { padding: 2rem 0 3.5rem; }
-  .lead { font-size: 1.1rem; }
-
+@media (max-width: 900px) {
   .nav-toggle { display: block; }
   .site-nav {
     position: absolute;
@@ -456,6 +459,15 @@ p { margin: 0 0 1em; }
   .nav-toggle[aria-expanded="true"] span:nth-child(1) { transform: translateY(7px) rotate(45deg); }
   .nav-toggle[aria-expanded="true"] span:nth-child(2) { opacity: 0; }
   .nav-toggle[aria-expanded="true"] span:nth-child(3) { transform: translateY(-7px) rotate(-45deg); }
+}
+
+/* ---------- Phone ---------- */
+
+@media (max-width: 760px) {
+  body { font-size: 1rem; }
+  .section { padding: 4rem 0; }
+  .hero { padding: 2rem 0 3.5rem; }
+  .lead { font-size: 1.1rem; }
 
   .hero-actions .btn, .section-cta .btn, .split-text .btn, .offer .btn, .final-cta .btn {
     display: block;
@@ -473,4 +485,11 @@ p { margin: 0 0 1em; }
 
   .footer-inner { flex-direction: column; }
   .footer-details { text-align: left; }
+}
+
+/* ---------- Very small phones ---------- */
+
+@media (max-width: 350px) {
+  .logo { font-size: 1rem; }
+  .logo img { width: 28px; height: 28px; margin-right: 0.45rem; }
 }
